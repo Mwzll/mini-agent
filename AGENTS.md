@@ -11,7 +11,7 @@ This file provides guidance to AI coding agents (e.g., ZCode) when working with 
 ```bash
 # Setup (Python 3.12+)
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"      # canonical install; requirements.txt is a stale snapshot
+pip install -e ".[dev]"      # canonical install (dev extras: pytest/ruff/mypy/httpx)
 
 # Run the server
 uvicorn src.main:app --reload --port 8000

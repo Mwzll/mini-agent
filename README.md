@@ -2,10 +2,8 @@
 
 不依赖任何 agent 框架（langgraph/openhands 等）、从零手写的最小可用 Agent。2026 Agent 技术笔试题 Vibe Coding 部分。
 
-## 笔试材料
+## AI 使用记录
 
-- [Agent Harness 架构设计题](./2026年Agent%20harness技术笔试题.md)
-- [Agent 后端架构设计题](./2026年Agent%20后端技术笔试题.md)
 - [AI Prompt 与问题解决记录](./AI_PROMPT_LOG.md)
 
 ## 运行方式
@@ -140,7 +138,6 @@ FastAPI (/chat, /sessions)
 minimal-agent/
 ├── pyproject.toml              # 依赖与工具链配置（权威来源）
 ├── .pre-commit-config.yaml     # git commit 前自动 lint 门禁
-├── requirements.txt            # 旧版依赖快照（以 pyproject 为准）
 ├── .env.example                # 模型接入配置模板
 ├── README.md
 ├── src/
