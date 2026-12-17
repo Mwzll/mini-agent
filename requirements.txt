@@ -1,0 +1,11 @@
+# 旧版依赖快照，仅供快速参考；权威来源是 pyproject.toml
+# 推荐安装方式: pip install -e ".[dev]"（含 ruff/mypy 等 dev 依赖）
+openai>=1.0.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+tiktoken>=0.5.0
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.0
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+httpx>=0.27.0
